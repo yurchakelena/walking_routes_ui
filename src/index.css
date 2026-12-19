@@ -1,0 +1,27 @@
+:root {
+  --bg-page: #faf6f0;
+  --bg-card: #fffdf9;
+  --bg-soft: #f3eadc;
+  --border-soft: #e6dccf;
+  --text-main: #3b3228;
+  --text-muted: #786a58;
+  --accent: #a67c52;
+  --accent-hover: #8c653e;
+  --danger: #c0564b;
+  --danger-bg: #fdf2f0;
+  --success: #4a7c59;
+  --success-bg: #f0f7f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  line-height: 1.5;
+}
